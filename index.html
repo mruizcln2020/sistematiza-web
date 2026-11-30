@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sistematiza — Agencia de IA para negocios en Culiacán</title>
+<meta name="description" content="Agentes de WhatsApp, automatización y sistemas a la medida con inteligencia artificial para negocios de Culiacán, Sinaloa.">
+<meta name="theme-color" content="#05070C">
+<meta property="og:title" content="Sistematiza — Tu negocio ya debería trabajar solo">
+<meta property="og:description" content="Agencia de IA en Culiacán: agentes de WhatsApp, automatización y sistemas a la medida.">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+body{margin:0;background:#05070C}
+a{color:inherit;text-decoration:none}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.6)}}
+@keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,-40px)}}
+@keyframes draw{0%{stroke-dashoffset:116}45%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-116}}
+@keyframes ring{from{transform:scale(1);opacity:.6}to{transform:scale(1.9);opacity:0}}
+@keyframes shine{to{background-position:200% 0}}
+.m{display:flex;width:max-content;animation:marq 30s linear infinite}
+.msg{animation:up .6s ease both}
+.shine{background:linear-gradient(90deg,#3DF5C8,#B9FFF0,#8B7BFF,#3DF5C8);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+.spot{position:relative;overflow:hidden;transition:transform .25s ease}
+.spot::before{content:'';position:absolute;inset:0;border-radius:inherit;background:radial-gradient(420px circle at var(--mx,-300px) var(--my,-300px),rgba(61,245,200,.14),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.spot::after{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:radial-gradient(240px circle at var(--mx,-300px) var(--my,-300px),#3DF5C8,transparent 65%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .3s;pointer-events:none}
+.spot:hover::before,.spot:hover::after{opacity:1}
+.spot:hover{transform:translateY(-3px)}
+.btn{transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(61,245,200,.35)}
+.hero .ring{opacity:0;transition:opacity .3s}
+.hero:hover .ring{opacity:1}
+.bento>*{min-width:0}
+@media (max-width:860px){.bento>*{grid-column:span 12!important}}
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+@keyframes cnt{from{--n:var(--from)}to{--n:var(--to)}}
+.num{animation:cnt 5s ease-in-out infinite alternate;counter-reset:n var(--n)}
+.num::after{content:counter(n)}
+@keyframes bar{from{transform:scaleY(var(--a))}to{transform:scaleY(var(--b))}}
+.bar{transform-origin:bottom;animation:bar 3.2s ease-in-out infinite alternate}
+@keyframes ln{0%{stroke-dashoffset:1}45%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+.ln{stroke-dasharray:1;animation:ln 9s ease-in-out infinite}
+@keyframes ar{0%,12%{opacity:0}45%,90%{opacity:1}100%{opacity:0}}
+.ar{animation:ar 9s ease-in-out infinite}
+@keyframes dn{from{stroke-dasharray:0 100}to{stroke-dasharray:var(--len) 100}}
+.dn{animation:dn 3.5s ease-out infinite alternate}
+@keyframes feed{to{transform:translateY(-50%)}}
+.feed{animation:feed 16s linear infinite}
+@keyframes gw{from{transform:scaleX(var(--a))}to{transform:scaleX(var(--b))}}
+.gw{transform-origin:left;animation:gw 4s ease-in-out infinite alternate}
+@keyframes dot{0%{offset-distance:0%;opacity:1}45%,90%{offset-distance:100%;opacity:1}100%{offset-distance:100%;opacity:0}}
+.dot{offset-path:path('M0 130 C40 120 60 90 100 95 S160 60 200 70 S270 30 310 40 S370 15 400 10');animation:dot 9s ease-in-out infinite}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+
+<div style="background:#05070C;color:#EEF2FF;font-family:Inter,sans-serif;overflow:hidden">
+
+<!-- AVISO TALLER -->
+<a href="#taller" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;background:#3DF5C8;color:#05070C;padding:12px 20px;font:600 14px Inter,sans-serif;text-align:center">
+<span style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.08em">TALLER DE IA · SÁB 12 DIC · CULIACÁN · CUPO 15</span><span>Faltan <span class="days">13</span> días. Aparta tu lugar →</span>
+</a>
+
+<!-- NAV -->
+<div style="position:sticky;top:0;z-index:40;background:rgba(5,7,12,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px clamp(20px,5vw,72px)">
+<a href="#top" style="display:flex;align-items:center;gap:12px">
+<span style="font:700 22px 'Space Grotesk',sans-serif;letter-spacing:-.02em">sistematiza<span style="color:#3DF5C8">.mx</span></span>
+</a>
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:15px;color:#B4BDD0">
+<a href="#servicios">Servicios</a><a href="#metodo">Método</a><a href="#casos">Sistemas</a><a href="#taller">Taller</a>
+<a class="btn" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20un%20diagn%C3%B3stico%20de%20IA%20para%20mi%20negocio" style="background:#3DF5C8;color:#05070C;font-weight:600;padding:12px 20px;border-radius:999px;min-height:20px">Hablar por WhatsApp</a>
+</div>
+</div>
+
+<!-- HERO -->
+<div id="top" class="hero" data-spot style="--mx:72%;--my:28%;position:relative;overflow:hidden;padding:clamp(48px,7vw,104px) clamp(20px,5vw,72px) 88px">
+<div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px"></div>
+<div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(61,245,200,.55) 1px,transparent 1px),linear-gradient(90deg,rgba(61,245,200,.55) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(300px circle at var(--mx) var(--my),#000,transparent);mask-image:radial-gradient(300px circle at var(--mx) var(--my),#000,transparent)"></div>
+<div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(640px circle at var(--mx) var(--my),rgba(61,245,200,.13),transparent 60%)"></div>
+<div aria-hidden="true" style="position:absolute;width:520px;height:520px;left:-160px;top:40%;border-radius:50%;background:rgba(139,123,255,.16);filter:blur(110px);animation:drift 14s ease-in-out infinite"></div>
+<svg aria-hidden="true" viewBox="0 0 64 64" style="position:absolute;right:-60px;top:20px;width:min(680px,90vw);opacity:.55">
+<path d="M46 16 H18 V32 H46 V48 H18" fill="none" stroke="#3DF5C8" stroke-width=".7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="116" style="animation:draw 7s ease-in-out infinite"/>
+<circle class="" cx="46" cy="16" r="1.4" fill="#3DF5C8"/><circle cx="18" cy="32" r="1.1" fill="#8B7BFF"/><circle cx="18" cy="48" r="1.4" fill="#3DF5C8"/>
+</svg>
+<div class="ring" aria-hidden="true" style="position:absolute;left:var(--mx);top:var(--my);width:34px;height:34px;margin:-17px 0 0 -17px;border:1.5px solid #3DF5C8;border-radius:50%;pointer-events:none;transition:left .12s ease-out,top .12s ease-out,opacity .3s"></div>
+
+<div style="position:relative;max-width:1296px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 520px;min-width:0">
+<div style="display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 16px;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.1em;color:#B4BDD0;background:rgba(5,7,12,.6)">
+<span style="width:8px;height:8px;border-radius:50%;background:#3DF5C8;display:inline-block;animation:pulse 1.8s ease-in-out infinite"></span>AGENCIA DE IA · CULIACÁN, SINALOA
+</div>
+<h1 style="margin:28px 0 0;font:700 clamp(46px,7.6vw,108px)/.96 'Space Grotesk',sans-serif;letter-spacing:-.045em">
+<span style="display:inline-block;animation:up .8s .05s both">Tu negocio</span> <span style="display:inline-block;animation:up .8s .2s both">ya debería</span> <span class="shine" style="display:inline-block;animation:up .8s .35s both,shine 6s 1.2s linear infinite">trabajar solo.</span></h1>
+<p style="margin:28px 0 0;max-width:560px;font-size:clamp(17px,1.6vw,21px);line-height:1.55;color:#B4BDD0;animation:up .8s .5s both">Ponemos inteligencia artificial a vender, responder, cotizar y administrar por ti. Tú dejas de apagar fuegos. Tu negocio, por fin, escala.</p>
+<div style="margin-top:36px;display:flex;flex-wrap:wrap;gap:14px;animation:up .8s .65s both">
+<a class="btn" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20un%20diagn%C3%B3stico%20de%20IA%20para%20mi%20negocio" style="display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#05070C;font-weight:600;font-size:17px;padding:18px 28px;border-radius:999px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#05070C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5Z"/><path d="M9 9.5c.3 2.3 2.2 4.2 4.5 4.5l1.2-1.2-1.8-1-.8.6a3.3 3.3 0 0 1-1.5-1.5l.6-.8-1-1.8Z"/></svg>
+Diagnóstico gratis por WhatsApp</a>
+<a class="btn" href="#casos" style="border:1px solid rgba(255,255,255,.22);font-weight:500;font-size:17px;padding:18px 28px;border-radius:999px;background:rgba(5,7,12,.5)">Ver sistemas reales</a>
+</div>
+</div>
+
+<div style="flex:1 1 400px;min-width:0;max-width:520px;margin:0 auto" data-tilt>
+<div style="transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s ease-out;background:rgba(12,17,28,.88);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:20px;box-shadow:0 40px 120px rgba(61,245,200,.14);animation:up .9s .3s both">
+<div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.08)">
+<div style="display:flex;align-items:center;gap:10px"><span style="width:9px;height:9px;border-radius:50%;background:#3DF5C8;display:inline-block;animation:pulse 1.8s ease-in-out infinite"></span><span style="font:500 13px 'JetBrains Mono',monospace">agente_ventas · en línea</span></div>
+<span style="font:500 12px 'JetBrains Mono',monospace;color:#9AA4B8">02:14 a.m.</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:18px;font-size:15px;line-height:1.45">
+<div class="msg" style="animation-delay:.9s;align-self:flex-start;max-width:82%;background:#161D2D;padding:12px 16px;border-radius:16px 16px 16px 4px">Hola, ¿cuánto cuesta una techumbre de 6×4 m?</div>
+<div class="msg" style="animation-delay:1.7s;align-self:flex-end;max-width:84%;background:#3DF5C8;color:#05070C;padding:12px 16px;border-radius:16px 16px 4px 16px;font-weight:500">Te armo la cotización en 20 segundos. ¿Cubierta de lámina o policarbonato?</div>
+<div class="msg" style="animation-delay:2.5s;align-self:flex-start;max-width:82%;background:#161D2D;padding:12px 16px;border-radius:16px 16px 16px 4px">Policarbonato.</div>
+<div class="msg" style="animation-delay:3.3s;align-self:flex-end;max-width:84%;background:#3DF5C8;color:#05070C;padding:12px 16px;border-radius:16px 16px 4px 16px;font-weight:500">Listo. Cotización enviada y visita agendada para el jueves 10:00.</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;font:500 12px 'JetBrains Mono',monospace">
+<span style="border:1px solid rgba(61,245,200,.4);color:#3DF5C8;border-radius:999px;padding:6px 12px">cotizó</span>
+<span style="border:1px solid rgba(61,245,200,.4);color:#3DF5C8;border-radius:999px;padding:6px 12px">agendó</span>
+<span style="border:1px solid rgba(139,123,255,.5);color:#B4A8FF;border-radius:999px;padding:6px 12px">avisó al dueño</span>
+</div>
+</div>
+<div style="margin-top:16px;text-align:center;font:500 11px 'JetBrains Mono',monospace;color:#9AA4B8;letter-spacing:.08em">EJEMPLO ILUSTRATIVO DE UN AGENTE EN WHATSAPP</div>
+</div>
+</div>
+</div>
+
+<!-- MARQUEE -->
+<div style="border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);overflow:hidden;padding:22px 0;background:#080B13">
+<div class="m" style="font:700 clamp(22px,3vw,34px) 'Space Grotesk',sans-serif;letter-spacing:-.02em;color:#6B7690;white-space:nowrap">
+<span style="padding-right:48px">RESPONDE <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i> COTIZA <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i> AGENDA <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i> COBRA <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i> REPORTA <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i> NO DUERME <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i></span>
+<span style="padding-right:48px">RESPONDE <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i> COTIZA <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i> AGENDA <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i> COBRA <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i> REPORTA <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i> NO DUERME <i style="display:inline-block;width:10px;height:10px;background:#3DF5C8;transform:rotate(45deg);margin:0 18px"></i></span>
+</div>
+</div>
+
+<!-- ANTES / DESPUÉS -->
+<div class="rv" style="padding:clamp(64px,9vw,120px) clamp(20px,5vw,72px)">
+<div style="max-width:1296px;margin:0 auto">
+<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#3DF5C8">01 · EL PROBLEMA</div>
+<h2 style="margin:16px 0 0;max-width:900px;font:700 clamp(36px,5.4vw,72px)/1 'Space Grotesk',sans-serif;letter-spacing:-.04em">Cada tarea repetida es dinero que se te va.</h2>
+<div style="margin-top:32px;display:inline-flex;gap:6px;padding:6px;border:1px solid rgba(255,255,255,.14);border-radius:999px">
+<button data-grp="mode" data-val="before">Hoy, a mano</button>
+<button data-grp="mode" data-val="after">Con Sistematiza</button>
+</div>
+<div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:16px">
+<template id="tpl-rows">
+<div class="spot" data-spot style="flex:1 1 260px;min-width:0;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px">
+<div style="font:500 12px 'JetBrains Mono',monospace;color:#9AA4B8;letter-spacing:.1em">{{ r.tag }}</div>
+<div style="margin-top:14px;font:700 26px/1.15 'Space Grotesk',sans-serif;letter-spacing:-.02em;color:{{ r.color }}">{{ r.title }}</div>
+<div style="margin-top:12px;font-size:16px;line-height:1.5;color:#B4BDD0">{{ r.text }}</div>
+</div>
+</template><span id="mt-rows" style="display:contents"></span>
+</div>
+</div>
+</div>
+
+<!-- SERVICIOS · BENTO -->
+<div id="servicios" class="rv" style="padding:clamp(40px,6vw,80px) clamp(20px,5vw,72px) clamp(64px,9vw,120px);background:#080B13">
+<div style="max-width:1296px;margin:0 auto">
+<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#3DF5C8">02 · QUÉ CONSTRUIMOS</div>
+<h2 style="margin:16px 0 0;max-width:900px;font:700 clamp(36px,5.4vw,72px)/1 'Space Grotesk',sans-serif;letter-spacing:-.04em">Seis formas de poner a la IA a trabajar para ti.</h2>
+<div class="bento" style="margin-top:48px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px">
+<div class="spot" data-spot style="grid-column:span 7;min-height:300px;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:28px">
+<div style="font:500 13px 'JetBrains Mono',monospace;color:#3DF5C8">01 · ESTRELLA</div>
+<div><div style="font:700 clamp(28px,3.4vw,44px)/1.05 'Space Grotesk',sans-serif;letter-spacing:-.03em">Agentes de WhatsApp</div>
+<div style="margin-top:14px;max-width:520px;font-size:17px;line-height:1.55;color:#B4BDD0">Atienden, cotizan, agendan y dan seguimiento a tus clientes las 24 horas. Tú recibes el resumen, ellos reciben respuesta al instante.</div></div>
+</div>
+<div class="spot" data-spot style="grid-column:span 5;min-height:300px;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:28px">
+<div style="font:500 13px 'JetBrains Mono',monospace;color:#3DF5C8">02</div>
+<div><div style="font:700 30px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em">Automatización de procesos</div>
+<div style="margin-top:12px;font-size:16px;line-height:1.55;color:#B4BDD0">Conectamos tus herramientas para que los datos se muevan solos, sin capturar dos veces.</div></div>
+</div>
+<div class="spot" data-spot style="grid-column:span 4;min-height:260px;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:28px">
+<div style="font:500 13px 'JetBrains Mono',monospace;color:#3DF5C8">03</div>
+<div><div style="font:700 26px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em">Sistemas a la medida</div>
+<div style="margin-top:12px;font-size:16px;line-height:1.55;color:#B4BDD0">Cotizadores, portales, inventarios y paneles hechos para tu operación.</div></div>
+</div>
+<div class="spot" data-spot style="grid-column:span 4;min-height:260px;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:28px">
+<div style="font:500 13px 'JetBrains Mono',monospace;color:#3DF5C8">04</div>
+<div><div style="font:700 26px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em">Páginas que venden</div>
+<div style="margin-top:12px;font-size:16px;line-height:1.55;color:#B4BDD0">Sitios de alto impacto que convierten visitas en conversaciones.</div></div>
+</div>
+<div class="spot" data-spot style="grid-column:span 4;min-height:260px;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:28px">
+<div style="font:500 13px 'JetBrains Mono',monospace;color:#3DF5C8">05</div>
+<div><div style="font:700 26px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em">Marketing con IA</div>
+<div style="margin-top:12px;font-size:16px;line-height:1.55;color:#B4BDD0">Contenido y campañas con tu voz de marca, a otra velocidad.</div></div>
+</div>
+<div class="spot" data-spot style="grid-column:span 12;background:#0A1512;border:1px solid rgba(61,245,200,.3);border-radius:24px;padding:32px 36px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 360px"><div style="font:500 13px 'JetBrains Mono',monospace;color:#3DF5C8">06 · CAPACITACIÓN</div>
+<div style="margin-top:10px;font:700 28px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em">Talleres para ti y tu equipo</div>
+<div style="margin-top:10px;font-size:16px;line-height:1.55;color:#B4BDD0;max-width:620px">Entrenamos a tu gente para usar IA todos los días, con resultados desde la primera sesión.</div></div>
+<a class="btn" href="#taller" style="border:1px solid #3DF5C8;color:#3DF5C8;font-weight:600;padding:16px 26px;border-radius:999px">Ver próximo taller →</a>
+</div>
+</div>
+</div>
+</div>
+
+<!-- MÉTODO -->
+<div id="metodo" class="rv" style="padding:clamp(64px,9vw,120px) clamp(20px,5vw,72px)">
+<div style="max-width:1296px;margin:0 auto">
+<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#3DF5C8">03 · EL MÉTODO</div>
+<h2 style="margin:16px 0 0;max-width:900px;font:700 clamp(36px,5.4vw,72px)/1 'Space Grotesk',sans-serif;letter-spacing:-.04em">De caos a sistema en cuatro pasos.</h2>
+<div style="margin-top:56px;display:flex;flex-wrap:wrap;gap:0;border-top:2px solid #3DF5C8">
+<template id="tpl-steps">
+<div style="flex:1 1 260px;min-width:0;padding:32px 28px 32px 0;position:relative">
+<span style="position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:#05070C;border:2px solid #3DF5C8"></span>
+<div style="margin-top:16px;font:700 clamp(72px,8vw,112px)/1 'Space Grotesk',sans-serif;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px #3DF5C8">{{ p.n }}</div>
+<div style="margin-top:12px;font:700 24px 'Space Grotesk',sans-serif;letter-spacing:-.02em">{{ p.title }}</div>
+<div style="margin-top:10px;font-size:16px;line-height:1.55;color:#B4BDD0">{{ p.text }}</div>
+</div>
+</template><span id="mt-steps" style="display:contents"></span>
+</div>
+</div>
+</div>
+
+<!-- RESULTADOS · TABLERO -->
+<div id="resultados" class="rv" style="padding:clamp(64px,9vw,120px) clamp(20px,5vw,72px)">
+<div style="max-width:1296px;margin:0 auto">
+<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#3DF5C8">04 · RESULTADOS</div>
+<h2 style="margin:16px 0 0;max-width:900px;font:700 clamp(36px,5.4vw,72px)/1 'Space Grotesk',sans-serif;letter-spacing:-.04em">Lo que no se mide, no crece. Tu negocio, en vivo.</h2>
+<p style="margin:20px 0 0;max-width:620px;font-size:18px;line-height:1.55;color:#B4BDD0">Cada sistema que construimos viene con un panel que se conecta a tus números reales: qué se vendió, quién preguntó y cuánto tiempo te ahorraste.</p>
+
+<div style="margin-top:48px" data-tilt>
+<div style="transform:perspective(1400px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .2s ease-out;background:#080B13;border:1px solid rgba(255,255,255,.14);border-radius:28px;box-shadow:0 50px 140px rgba(61,245,200,.12);overflow:hidden">
+
+<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:16px 24px;border-bottom:1px solid rgba(255,255,255,.08);background:#0A0F1A">
+<div style="display:flex;align-items:center;gap:14px">
+<span style="display:flex;gap:7px"><i style="width:11px;height:11px;border-radius:50%;background:#FF8A7A;display:block"></i><i style="width:11px;height:11px;border-radius:50%;background:#FFD66B;display:block"></i><i style="width:11px;height:11px;border-radius:50%;background:#3DF5C8;display:block"></i></span>
+<span style="font:500 13px 'JetBrains Mono',monospace;color:#B4BDD0">panel_de_resultados · en vivo</span>
+</div>
+<div style="display:inline-flex;gap:4px;padding:4px;border:1px solid rgba(255,255,255,.14);border-radius:999px">
+<button data-grp="per" data-val="hoy">Hoy</button>
+<button data-grp="per" data-val="semana">Semana</button>
+<button data-grp="per" data-val="mes">Mes</button>
+</div>
+</div>
+
+<div style="padding:24px;display:flex;flex-direction:column;gap:16px">
+
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<template id="tpl-kpis">
+<div class="spot" data-spot style="flex:1 1 220px;min-width:0;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px">
+<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.08em;color:#9AA4B8">{{ k.label }}</div>
+<div style="margin-top:12px;display:flex;align-items:baseline;gap:6px;font:700 clamp(36px,4vw,52px)/1 'Space Grotesk',sans-serif;letter-spacing:-.03em">
+<span class="num" style="{{ k.style }}"></span><span style="font-size:20px;color:#3DF5C8">{{ k.unit }}</span>
+</div>
+<div style="margin-top:10px;font:500 12px 'JetBrains Mono',monospace;color:#3DF5C8">▲ {{ k.delta }}</div>
+</div>
+</template><span id="mt-kpis" style="display:contents"></span>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:2 1 520px;min-width:0;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px">
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center">
+<div style="font:700 18px 'Space Grotesk',sans-serif">Ventas y prospectos</div>
+<div style="display:flex;gap:16px;font:500 12px 'JetBrains Mono',monospace;color:#B4BDD0"><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#3DF5C8;margin-right:6px"></i>Ventas</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#8B7BFF;margin-right:6px"></i>Prospectos</span></div>
+</div>
+<svg viewBox="0 0 400 160" style="width:100%;height:auto;margin-top:14px;display:block" role="img" aria-label="Gráfica de ventas y prospectos creciendo en el tiempo">
+<g stroke="rgba(255,255,255,.07)"><path d="M0 40H400M0 80H400M0 120H400"/></g>
+<path class="ar" d="M0 130 C40 120 60 90 100 95 S160 60 200 70 S270 30 310 40 S370 15 400 10 V160 H0 Z" fill="rgba(61,245,200,.12)"/>
+<path class="ln" pathLength="1" d="M0 140 C50 135 80 120 120 115 S180 100 220 95 S290 70 330 65 S380 50 400 45" fill="none" stroke="#8B7BFF" stroke-width="2" stroke-linecap="round" style="animation-delay:.3s"/>
+<path class="ln" pathLength="1" d="M0 130 C40 120 60 90 100 95 S160 60 200 70 S270 30 310 40 S370 15 400 10" fill="none" stroke="#3DF5C8" stroke-width="2.5" stroke-linecap="round"/>
+<circle class="dot" r="5" fill="#3DF5C8"/>
+</svg>
+</div>
+<div style="flex:1 1 300px;min-width:0;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px;display:flex;flex-direction:column">
+<div style="font:700 18px 'Space Grotesk',sans-serif">Cotizaciones por día</div>
+<div style="flex:1;min-height:150px;margin-top:18px;display:flex;align-items:flex-end;gap:10px">
+<div style="flex:1;height:150px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px"><div class="bar" style="--a:.35;--b:.8;height:100%;background:#3DF5C8;border-radius:8px 8px 3px 3px"></div></div>
+<div style="flex:1;height:150px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px"><div class="bar" style="--a:.5;--b:.95;height:100%;background:#3DF5C8;border-radius:8px 8px 3px 3px;animation-delay:-.6s"></div></div>
+<div style="flex:1;height:150px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px"><div class="bar" style="--a:.25;--b:.65;height:100%;background:#3DF5C8;border-radius:8px 8px 3px 3px;animation-delay:-1.2s"></div></div>
+<div style="flex:1;height:150px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px"><div class="bar" style="--a:.6;--b:1;height:100%;background:#8B7BFF;border-radius:8px 8px 3px 3px;animation-delay:-1.8s"></div></div>
+<div style="flex:1;height:150px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px"><div class="bar" style="--a:.4;--b:.85;height:100%;background:#3DF5C8;border-radius:8px 8px 3px 3px;animation-delay:-2.4s"></div></div>
+<div style="flex:1;height:150px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px"><div class="bar" style="--a:.2;--b:.5;height:100%;background:#3DF5C8;border-radius:8px 8px 3px 3px;animation-delay:-3s"></div></div>
+<div style="flex:1;height:150px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px"><div class="bar" style="--a:.15;--b:.4;height:100%;background:#3DF5C8;border-radius:8px 8px 3px 3px;animation-delay:-3.6s"></div></div>
+</div>
+<div style="margin-top:10px;display:flex;justify-content:space-between;font:500 11px 'JetBrains Mono',monospace;color:#9AA4B8"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+</div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 260px;min-width:0;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px">
+<div style="font:700 18px 'Space Grotesk',sans-serif">De dónde llegan</div>
+<div style="margin-top:16px;display:flex;align-items:center;gap:20px;flex-wrap:wrap">
+<svg viewBox="0 0 100 100" width="130" height="130" role="img" aria-label="Dona: WhatsApp 55%, redes 30%, web 15%" style="transform:rotate(-90deg)">
+<circle cx="50" cy="50" r="38" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="12"/>
+<circle class="dn" pathLength="100" cx="50" cy="50" r="38" fill="none" stroke="#3DF5C8" stroke-width="12" style="--len:55"/>
+<circle class="dn" pathLength="100" cx="50" cy="50" r="38" fill="none" stroke="#8B7BFF" stroke-width="12" stroke-dashoffset="-55" style="--len:30"/>
+<circle class="dn" pathLength="100" cx="50" cy="50" r="38" fill="none" stroke="#6B7690" stroke-width="12" stroke-dashoffset="-85" style="--len:15"/>
+</svg>
+<div style="display:flex;flex-direction:column;gap:10px;font:500 13px 'JetBrains Mono',monospace;color:#B4BDD0">
+<span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#3DF5C8;margin-right:8px"></i>WhatsApp 55%</span>
+<span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#8B7BFF;margin-right:8px"></i>Redes 30%</span>
+<span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#6B7690;margin-right:8px"></i>Web 15%</span>
+</div>
+</div>
+</div>
+<div style="flex:1 1 260px;min-width:0;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px">
+<div style="font:700 18px 'Space Grotesk',sans-serif">Metas del mes</div>
+<div style="margin-top:18px;display:flex;flex-direction:column;gap:18px;font:500 12px 'JetBrains Mono',monospace;color:#B4BDD0">
+<div>VENTAS<div style="margin-top:8px;height:10px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden"><div class="gw" style="--a:.55;--b:.92;height:100%;background:#3DF5C8;border-radius:99px"></div></div></div>
+<div>SEGUIMIENTO A CLIENTES<div style="margin-top:8px;height:10px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden"><div class="gw" style="--a:.4;--b:.78;height:100%;background:#8B7BFF;border-radius:99px;animation-delay:-1.2s"></div></div></div>
+<div>TIEMPO DE RESPUESTA<div style="margin-top:8px;height:10px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden"><div class="gw" style="--a:.7;--b:.98;height:100%;background:#3DF5C8;border-radius:99px;animation-delay:-2.4s"></div></div></div>
+</div>
+</div>
+<div style="flex:1 1 260px;min-width:0;background:#0C111C;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px;display:flex;flex-direction:column">
+<div style="font:700 18px 'Space Grotesk',sans-serif;display:flex;align-items:center;gap:10px"><span style="width:8px;height:8px;border-radius:50%;background:#3DF5C8;display:inline-block;animation:pulse 1.8s ease-in-out infinite"></span>Actividad en vivo</div>
+<div style="margin-top:14px;height:130px;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent)">
+<div class="feed" style="display:flex;flex-direction:column;gap:12px;font-size:14px;color:#B4BDD0">
+<span>Cotización enviada · techumbre 6×4</span><span>Cita agendada · jueves 10:00</span><span>Nuevo prospecto · WhatsApp</span><span>Pago registrado · anticipo</span><span>Reporte semanal enviado al dueño</span>
+<span>Cotización enviada · techumbre 6×4</span><span>Cita agendada · jueves 10:00</span><span>Nuevo prospecto · WhatsApp</span><span>Pago registrado · anticipo</span><span>Reporte semanal enviado al dueño</span>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+<div style="margin-top:16px;text-align:center;font:500 11px 'JetBrains Mono',monospace;color:#9AA4B8;letter-spacing:.08em">DATOS DE EJEMPLO · TU PANEL SE CONECTA A TUS NÚMEROS REALES</div>
+</div>
+</div>
+</div>
+
+<!-- SISTEMAS REALES · LISTA -->
+<div id="casos" class="rv" style="padding:clamp(64px,9vw,120px) clamp(20px,5vw,72px);background:#080B13">
+<div style="max-width:1296px;margin:0 auto">
+<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#3DF5C8">05 · SISTEMAS REALES</div>
+<h2 style="margin:16px 0 0;max-width:900px;font:700 clamp(36px,5.4vw,72px)/1 'Space Grotesk',sans-serif;letter-spacing:-.04em">No vendemos humo. Construimos sistemas que ya funcionan.</h2>
+<div style="margin-top:48px;border-top:1px solid rgba(255,255,255,.12)">
+<template id="tpl-cases">
+<div class="spot" data-spot style="border-bottom:1px solid rgba(255,255,255,.12);padding:32px 8px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:baseline;border-radius:0">
+<div style="flex:1 1 320px;min-width:0;font:700 clamp(26px,3.4vw,44px)/1.05 'Space Grotesk',sans-serif;letter-spacing:-.03em">{{ c.title }}</div>
+<div style="flex:1 1 300px;min-width:0;font-size:16px;line-height:1.55;color:#B4BDD0">{{ c.text }}</div>
+<span style="font:500 11px 'JetBrains Mono',monospace;letter-spacing:.1em;color:#B4A8FF;border:1px solid rgba(139,123,255,.5);border-radius:999px;padding:6px 14px">{{ c.tag }}</span>
+</div>
+</template><span id="mt-cases" style="display:contents"></span>
+</div>
+</div>
+</div>
+
+<!-- TALLER -->
+<div id="taller" class="rv" style="padding:clamp(64px,9vw,120px) clamp(20px,5vw,72px)">
+<div class="spot" data-spot style="max-width:1296px;margin:0 auto;border:1px solid rgba(61,245,200,.4);border-radius:32px;padding:clamp(28px,5vw,64px);display:flex;flex-wrap:wrap;gap:40px;align-items:center;background:#0A1512">
+<div style="flex:1 1 440px;min-width:0">
+<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#3DF5C8">06 · TALLER PRESENCIAL · CUPO 15</div>
+<h2 style="margin:16px 0 0;font:700 clamp(34px,4.8vw,64px)/1 'Space Grotesk',sans-serif;letter-spacing:-.04em">Sal del taller con tu negocio ya en internet.</h2>
+<p style="margin:20px 0 0;max-width:560px;font-size:18px;line-height:1.55;color:#B4BDD0">Un sábado, de mañana. Aprendes a usar IA en tu negocio y te vas con algo publicado: tu propia página. Con garantía de devolución.</p>
+</div>
+<div style="flex:0 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px;position:relative">
+<div style="font:500 13px 'JetBrains Mono',monospace;color:#3DF5C8;letter-spacing:.1em">FALTAN <span class="days">13</span> DÍAS</div>
+<div style="font:700 28px 'Space Grotesk',sans-serif">Sábado 12 de diciembre</div>
+<div style="font:500 14px 'JetBrains Mono',monospace;color:#9AA4B8">CULIACÁN · 4 A 5 HORAS</div>
+<div style="font:700 56px/1 'Space Grotesk',sans-serif;color:#3DF5C8;letter-spacing:-.03em">$600 <span style="font-size:18px;color:#9AA4B8;font-weight:500">preventa</span></div>
+<a class="btn" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20un%20diagn%C3%B3stico%20de%20IA%20para%20mi%20negocio" style="margin-top:6px;background:#3DF5C8;color:#05070C;font-weight:600;font-size:17px;padding:18px 28px;border-radius:999px;text-align:center">Apartar mi lugar con $200 →</a>
+</div>
+</div>
+</div>
+
+<!-- CTA FINAL -->
+<div id="contacto" data-spot style="--mx:50%;--my:60%;position:relative;overflow:hidden;padding:clamp(72px,10vw,140px) clamp(20px,5vw,72px);text-align:center;border-top:1px solid rgba(255,255,255,.08)">
+<div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(600px circle at var(--mx) var(--my),rgba(61,245,200,.14),transparent 60%)"></div>
+<div style="position:relative;max-width:1000px;margin:0 auto">
+<h2 style="margin:0;font:700 clamp(44px,8vw,112px)/.95 'Space Grotesk',sans-serif;letter-spacing:-.045em">Deja de hacerlo <span class="shine">a mano.</span></h2>
+<p style="margin:28px auto 0;max-width:600px;font-size:20px;line-height:1.55;color:#B4BDD0">Cuéntanos qué te quita tiempo. En 30 minutos te decimos qué se puede automatizar, cuánto cuesta y en cuánto tiempo.</p>
+<a class="btn" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20un%20diagn%C3%B3stico%20de%20IA%20para%20mi%20negocio" style="display:inline-flex;align-items:center;gap:12px;margin-top:36px;background:#25D366;color:#05070C;font-weight:600;font-size:19px;padding:22px 38px;border-radius:999px">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#05070C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5Z"/></svg>
+Escríbenos por WhatsApp</a>
+</div>
+</div>
+
+<!-- FOOTER -->
+<div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding:32px clamp(20px,5vw,72px) 96px;border-top:1px solid rgba(255,255,255,.08);font-size:14px;color:#9AA4B8">
+<span style="font:700 18px 'Space Grotesk',sans-serif;color:#EEF2FF">sistematiza<span style="color:#3DF5C8">.mx</span></span>
+<span>Agencia de IA para negocios · Culiacán, Sinaloa</span>
+<span>© 2026 Sistematiza</span>
+</div>
+
+<!-- BOTÓN FLOTANTE WHATSAPP -->
+<a href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20un%20diagn%C3%B3stico%20de%20IA%20para%20mi%20negocio" aria-label="Escríbenos por WhatsApp" style="position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px;background:#25D366;color:#05070C;font-weight:600;font-size:15px;padding:14px 20px;border-radius:999px;box-shadow:0 12px 40px rgba(37,211,102,.4)">
+<span aria-hidden="true" style="position:absolute;inset:0;border-radius:999px;border:2px solid #25D366;animation:ring 2s ease-out infinite;pointer-events:none"></span>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#05070C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5Z"/></svg>WhatsApp</a>
+
+</div>
+
+<script>
+(function(){
+var R='#FF8A7A',G='#3DF5C8';
+var DATA={
+rows:{before:[
+{tag:'ATENCIÓN',title:'WhatsApp sin responder',text:'Clientes que preguntan de noche y se van con la competencia.',color:R},
+{tag:'VENTAS',title:'Cotizaciones a mano',text:'Horas armando precios que un sistema calcula en segundos.',color:R},
+{tag:'ADMINISTRACIÓN',title:'Excel y papeles',text:'Cobranza, inventario y reportes regados en mil lugares.',color:R},
+{tag:'TÚ',title:'Siempre apagando fuegos',text:'El negocio depende de ti las 24 horas. No escala.',color:R}],
+after:[
+{tag:'ATENCIÓN',title:'Respuesta en segundos',text:'Un agente atiende, califica y agenda a cualquier hora.',color:G},
+{tag:'VENTAS',title:'Cotización automática',text:'El cliente pide, el sistema calcula y envía. Tú cierras.',color:G},
+{tag:'ADMINISTRACIÓN',title:'Todo en un solo sistema',text:'Datos ordenados, reportes en vivo y alertas a tu celular.',color:G},
+{tag:'TÚ',title:'Tiempo para crecer',text:'Dejas la operación repetitiva. Te enfocas en decidir.',color:G}]},
+steps:[
+{n:'01',title:'Diagnóstico',text:'Detectamos dónde pierdes tiempo y dinero. Gratis y sin compromiso.'},
+{n:'02',title:'Diseño',text:'Te mostramos el sistema antes de construirlo: flujo, costo y tiempos.'},
+{n:'03',title:'Implementación',text:'Lo construimos, lo conectamos a tus herramientas y lo probamos contigo.'},
+{n:'04',title:'Acompañamiento',text:'Ajustamos, medimos y mejoramos mientras tu negocio lo usa en el día a día.'}],
+cases:[
+{tag:'COTIZADOR',title:'Cotizador de techumbres',text:'El cliente elige estructura, cubierta y medidas; recibe cotización formal con tiempos.'},
+{tag:'ADMINISTRACIÓN',title:'Sistema para condominios',text:'Cuotas de mantenimiento, gastos y reportes de una privada, en un solo panel.'},
+{tag:'DOCUMENTOS',title:'Validador de licitaciones',text:'Revisa los documentos de cada concursante y arma el PDF final sin errores.'},
+{tag:'MEMBRESÍAS',title:'Membresías y control de acceso',text:'Check-in, vigencias y cobros para negocios con clientes recurrentes.'}],
+per:{hoy:[[34,48],[8,12],[3,5],[3,4]],semana:[[220,312],[52,74],[14,21],[19,28]],mes:[[900,1284],[210,296],[61,87],[88,126]]}
+};
+var META=[['CONVERSACIONES ATENDIDAS','','+18% vs. periodo anterior'],['COTIZACIONES ENVIADAS','','+24% vs. periodo anterior'],['CITAS AGENDADAS','','+12% vs. periodo anterior'],['HORAS AHORRADAS','h','tiempo que ya no gastas a mano']];
+var ON='border:0;cursor:pointer;font:600 15px Inter,sans-serif;padding:12px 22px;border-radius:999px;min-height:44px;background:#3DF5C8;color:#05070C';
+var OFF='border:0;cursor:pointer;font:500 15px Inter,sans-serif;padding:12px 22px;border-radius:999px;min-height:44px;background:transparent;color:#B4BDD0';
+var PON='border:0;cursor:pointer;font:600 13px Inter,sans-serif;padding:10px 18px;border-radius:999px;min-height:40px;background:#3DF5C8;color:#05070C';
+var POFF='border:0;cursor:pointer;font:500 13px Inter,sans-serif;padding:10px 18px;border-radius:999px;min-height:40px;background:transparent;color:#B4BDD0';
+var state={mode:'before',per:'semana'};
+function render(id,items){
+  var t=document.getElementById('tpl-'+id),m=document.getElementById('mt-'+id);
+  if(!t||!m)return;
+  m.innerHTML=items.map(function(it){return t.innerHTML.replace(/\{\{\s*\w+\.(\w+)\s*\}\}/g,function(_,k){return it[k]==null?'':it[k];});}).join('');
+}
+function draw(){
+  render('rows',DATA.rows[state.mode]);
+  render('steps',DATA.steps);
+  render('cases',DATA.cases);
+  var D=DATA.per[state.per];
+  render('kpis',META.map(function(m,i){return {label:m[0],unit:m[1],delta:m[2],style:'--from:'+D[i][0]+';--to:'+D[i][1]+';animation-delay:-'+(i*0.7)+'s'};}));
+  document.querySelectorAll('[data-grp]').forEach(function(b){
+    var on=state[b.dataset.grp]===b.dataset.val,mode=b.dataset.grp==='mode';
+    b.style.cssText=on?(mode?ON:PON):(mode?OFF:POFF);
+    b.setAttribute('aria-pressed',on);
+  });
+}
+document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-grp]');if(!b)return;
+  state[b.dataset.grp]=b.dataset.val;draw();
+});
+document.addEventListener('mousemove',function(e){
+  var el=e.target.closest('[data-spot]');
+  while(el){
+    var r=el.getBoundingClientRect(),k=r.width?el.offsetWidth/r.width:1;
+    el.style.setProperty('--mx',((e.clientX-r.left)*k)+'px');
+    el.style.setProperty('--my',((e.clientY-r.top)*k)+'px');
+    el=el.parentElement&&el.parentElement.closest('[data-spot]');
+  }
+  var t=e.target.closest('[data-tilt]');
+  if(t){var q=t.getBoundingClientRect(),x=(e.clientX-q.left)/q.width-.5,y=(e.clientY-q.top)/q.height-.5;
+    t.style.setProperty('--rx',(-y*12)+'deg');t.style.setProperty('--ry',(x*14)+'deg');}
+});
+document.querySelectorAll('[data-tilt]').forEach(function(t){
+  t.addEventListener('mouseleave',function(){t.style.setProperty('--rx','0deg');t.style.setProperty('--ry','0deg');});
+});
+var d=Math.max(0,Math.ceil((new Date(2026,11,12)-new Date())/86400000));
+document.querySelectorAll('.days').forEach(function(n){n.textContent=d;});
+draw();
+})();
+</script>
+</body>
+</html>
