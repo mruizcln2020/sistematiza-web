@@ -1,1 +1,339 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070C">
+<title>Taller de IA para negocios en Culiacán | sistematiza.mx</title>
+<meta name="description" content="Sal con la página de tu negocio publicada en una sola mañana. Taller presencial en Culiacán, sábado 12 de diciembre. Cupo de 15 personas.">
+<meta property="og:title" content="Sal con la página de tu negocio publicada en una mañana">
+<meta property="og:description" content="Taller presencial de IA para negocios. Culiacán, sábado 12 de diciembre. Cupo de 15 personas.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+:root{--bg:#05070C;--panel:#0C111C;--line:#1A2236;--text:#E8ECF4;--muted:#8E99AE;--accent:#4DE1C1;--blue:#7DB7FF;--mx:50%;--my:30%}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,sans-serif;font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(520px circle at var(--mx) var(--my),rgba(77,225,193,.09),transparent 60%);z-index:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--accent),var(--blue));transform:scaleX(0);transform-origin:0 50%;z-index:60}
+.strip{background:var(--accent);color:#04120E;text-align:center;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:10px 16px;position:relative;z-index:2}
+header.top{position:sticky;top:0;z-index:50;background:rgba(5,7,12,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.top.s{border-color:var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.logo b{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#04120E;font-weight:800;text-decoration:none;padding:16px 28px;border-radius:12px;transition:transform .2s,box-shadow .2s;will-change:transform}
+.btn:hover{box-shadow:0 12px 34px rgba(77,225,193,.28)}
+.btn.sm{padding:10px 18px;font-size:15px;border-radius:10px}
+.ghost{color:var(--text);font-weight:600;text-decoration:none;padding:16px 10px}
+.ghost:hover{color:var(--accent)}
+h1,h2,h3{margin:0;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(42px,7vw,78px);font-weight:800}
+h2{font-size:clamp(30px,4.4vw,48px);font-weight:800}
+.gt{background:linear-gradient(90deg,var(--accent),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* HERO */
+.hero-wrap{position:relative;overflow:hidden}
+.gridbg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 25%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 25%,#000 10%,transparent 70%);opacity:.45}
+.orb{position:absolute;width:560px;height:560px;border-radius:50%;pointer-events:none;animation:drift 16s ease-in-out infinite alternate}
+.o1{left:-160px;top:-120px;background:radial-gradient(circle,rgba(77,225,193,.22),transparent 65%)}
+.o2{right:-180px;top:60px;background:radial-gradient(circle,rgba(125,183,255,.20),transparent 65%);animation-duration:22s;animation-direction:alternate-reverse}
+@keyframes drift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(60px,40px,0) scale(1.15)}}
+.hero{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding:56px 0 80px;position:relative;z-index:1}
+.hero>div{flex:1 1 420px;min-width:0}
+.sub{color:var(--muted);font-size:20px;max-width:520px;margin:22px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.note{color:var(--muted);font-size:15px;margin-top:18px}
+.live{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:rgba(12,17,28,.7);border-radius:999px;padding:7px 14px;margin-bottom:22px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(77,225,193,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(77,225,193,0)}100%{box-shadow:0 0 0 0 rgba(77,225,193,0)}}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s}
+.term .bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:#2A3350}
+.prompt{font-family:'JetBrains Mono',monospace;font-size:14px;padding:18px;color:var(--accent);line-height:1.5;min-height:92px}
+.caret{display:inline-block;width:8px;height:16px;background:var(--accent);vertical-align:-3px;margin-left:2px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.site{margin:0 18px 18px;background:#fff;color:#0E2233;border-radius:10px;padding:22px;transition:opacity .6s,transform .6s}
+.site b{font-size:22px;display:block;letter-spacing:-.02em}
+.site span{display:inline-block;margin-top:10px;background:#0B6E69;color:#fff;font-weight:700;font-size:14px;padding:8px 14px;border-radius:6px}
+.js .site{opacity:0;transform:translateY(14px)}
+.js .site.show{opacity:1;transform:none}
+/* MARQUEE */
+.marq{border-block:1px solid var(--line);overflow:hidden;position:relative;z-index:1;background:rgba(12,17,28,.5)}
+.marq div{display:flex;gap:48px;width:max-content;padding:16px 0;animation:mq 28s linear infinite;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.marq span::after{content:"/";margin-left:48px;color:var(--accent)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:0}
+.stat{padding:36px 24px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:clamp(38px,5vw,56px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.stat span{color:var(--muted);font-size:15px}
+/* SECTIONS */
+section{padding:80px 0;border-top:1px solid var(--line);position:relative;z-index:1}
+.n{font-family:'JetBrains Mono',monospace;color:var(--accent);font-size:13px;letter-spacing:.12em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:32px}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px;overflow:hidden;transition:border-color .25s,transform .25s}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(280px circle at var(--cx,50%) var(--cy,50%),rgba(77,225,193,.14),transparent 60%)}
+.card:hover{border-color:#2B3A5C;transform:translateY(-4px)}
+.card:hover::after{opacity:1}
+.card h3{font-size:21px;margin-bottom:8px;letter-spacing:-.02em}
+.card p{margin:0;color:var(--muted);font-size:16px}
+/* TIMELINE */
+.tl{position:relative;padding-left:34px;margin-top:28px}
+.tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl::after{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--blue));transform:scaleY(var(--p,0));transform-origin:50% 0}
+.row{position:relative;display:flex;flex-wrap:wrap;gap:6px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:-34px;top:30px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:border-color .3s,box-shadow .3s}
+.row.in::before{border-color:var(--accent);box-shadow:0 0 0 5px rgba(77,225,193,.12)}
+.row .t{flex:0 0 150px;font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--accent)}
+.row div:last-child{flex:1 1 300px;min-width:0}
+.row b{display:block;font-size:20px;letter-spacing:-.01em}
+.row span{color:var(--muted);font-size:16px}
+/* PRICE */
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:32px}
+.price .p{border:1px solid var(--line);border-radius:20px;padding:34px;background:var(--panel)}
+.price .p.hot{border:1px solid transparent;background:linear-gradient(#0D1823,#0C111C) padding-box,conic-gradient(from var(--a),transparent 0 62%,var(--accent) 80%,var(--blue) 90%,transparent) border-box;animation:spin 6s linear infinite}
+@keyframes spin{to{--a:360deg}}
+.big{font-size:72px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:10px 0}
+.cd{display:flex;gap:10px;margin:6px 0 18px;font-family:'JetBrains Mono',monospace}
+.cd div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:8px 12px;text-align:center;min-width:62px}
+.cd b{display:block;font-size:22px;font-weight:500;color:var(--text)}
+.cd span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.guar{margin-top:16px;border:1px dashed #2B3A5C;border-radius:14px;padding:18px 22px}
+.pre-end .p-pre{display:none}
+body:not(.pre-end) .p-norm{display:none}
+.pre-end .p.normal{display:none}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-family:'JetBrains Mono',monospace;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin:10px 0 0}
+.final{text-align:center;padding:100px 0;overflow:hidden}
+.final::before{content:"";position:absolute;left:50%;top:50%;width:700px;height:700px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(77,225,193,.14),transparent 62%);pointer-events:none}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);position:relative;z-index:1}
+/* STICKY CTA */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(5,7,12,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
+.sticky.on{transform:none}
+.sticky .btn{display:block;text-align:center;width:100%}
+@media (max-width:720px){.sticky{display:block}body{padding-bottom:84px}.stat{border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}}
+/* REVEAL */
+.rv{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv{opacity:0;transform:translateY(22px)}
+.js .rv.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}.js .rv,.js .site{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<div class="strip">Taller de IA · Sáb 12 dic · Culiacán · Cupo 15</div>
+<header class="top" id="top"><div class="wrap"><nav>
+<a class="logo" href="https://sistematiza.mx">sistematiza<b>.mx</b></a>
+<a class="btn sm" data-mag href="https://wa.me/526672110376?text=Hola%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20taller%20del%2012%20de%20diciembre">Apartar mi lugar</a>
+</nav></div></header>
 
+<div class="hero-wrap" id="heroWrap">
+<div class="gridbg"></div><div class="orb o1"></div><div class="orb o2"></div>
+<div class="wrap">
+<div class="hero">
+<div>
+<div class="live mono" style="color:var(--text)"><i></i>Taller presencial · 9:00 a 13:00</div>
+<h1>Sal con la página de tu negocio <span class="gt">publicada</span> en una sola mañana.</h1>
+<p class="sub">Le escribes a la IA lo que haces y ella construye tu página. Yo te enseño cómo, paso a paso, sin saber programar. Cupo de 15 personas.</p>
+<div class="cta">
+<a class="btn" data-mag href="https://wa.me/526672110376?text=Hola%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20taller%20del%2012%20de%20diciembre">Apartar con $200</a>
+<a class="ghost" href="#temario">Ver el temario</a>
+</div>
+<p class="note">Garantía: si no sales con tu página publicada, te devolvemos tu dinero.</p>
+</div>
+<div class="term" id="term" aria-hidden="true">
+<div class="bar"><i></i><i></i><i></i></div>
+<div class="prompt"><span id="typed">&gt; Hazme la página de mi herrería, con mis servicios y un botón de WhatsApp para cotizar.</span><span class="caret" id="caret" style="display:none"></span></div>
+<div class="site" id="site"><b>Herrería Ejemplo</b>Techumbres, portones y estructuras a la medida en Culiacán.<br><span>Cotizar por WhatsApp</span></div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="marq" aria-hidden="true"><div><span>tu página</span><span>tu botón de whatsapp</span><span>tu link</span><span>publicada hoy</span><span>sin programar</span><span>en una mañana</span><span>tu página</span><span>tu botón de whatsapp</span><span>tu link</span><span>publicada hoy</span><span>sin programar</span><span>en una mañana</span></div></div>
+
+<div class="wrap">
+<div class="stats">
+<div class="stat"><b><span data-count="4">4</span> h</b><span>de trabajo guiado</span></div>
+<div class="stat"><b><span data-count="15">15</span></b><span>lugares en total</span></div>
+<div class="stat"><b>$<span data-count="0">0</span></b><span>en herramientas</span></div>
+<div class="stat"><b><span data-count="1">1</span></b><span>página publicada, la tuya</span></div>
+</div>
+</div>
+
+<section>
+<div class="wrap rv">
+<div class="n">01 · PARA QUIÉN</div>
+<h2 style="margin-top:12px">Si ya vendes y no sales en internet, esto es para ti.</h2>
+<div class="grid">
+<div class="card"><h3>Tienes un negocio u oficio</h3><p>Tus clientes llegan por recomendación o por WhatsApp.</p></div>
+<div class="card"><h3>Nunca hiciste una página</h3><p>O te cotizaron una y te pareció cara o lenta.</p></div>
+<div class="card"><h3>No sabes programar</h3><p>No hace falta. Escribes lo que haces, como se lo dirías a un cliente.</p></div>
+</div>
+<p class="note">Qué traer: laptop con carga y un correo de Gmail.</p>
+</div>
+</section>
+
+<section id="temario">
+<div class="wrap rv">
+<div class="n">02 · TEMARIO</div>
+<h2 style="margin:12px 0 0">Cuatro horas. Un resultado.</h2>
+<div class="tl" id="tl">
+<div class="row"><div class="t">9:00 – 9:30</div><div><b>Arranque</b><span>Qué puede hacer la IA por tu negocio y qué no. Abrimos las herramientas gratuitas.</span></div></div>
+<div class="row"><div class="t">9:30 – 10:15</div><div><b>Tu negocio en palabras</b><span>Defines qué vendes, a quién y qué quieres que haga quien te visite.</span></div></div>
+<div class="row"><div class="t">10:15 – 11:15</div><div><b>Construyes tu página con IA</b><span>Se la pides a la IA paso a paso, con tu texto, tus servicios y tu botón de WhatsApp.</span></div></div>
+<div class="row"><div class="t">11:15 – 11:40</div><div><b>Coffee break</b><span>Incluido.</span></div></div>
+<div class="row"><div class="t">11:40 – 12:25</div><div><b>Ajustas y mejoras</b><span>Cambias colores, fotos y textos, y la revisas desde tu celular.</span></div></div>
+<div class="row"><div class="t">12:25 – 13:00</div><div><b>La publicas en internet</b><span>Te vas con tu link funcionando y los siguientes pasos: anuncios, dominio propio y un asistente de WhatsApp.</span></div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap rv">
+<div class="n">03 · TE LLEVAS</div>
+<h2 style="margin-top:12px">Esto sale contigo.</h2>
+<div class="grid">
+<div class="card"><h3>Tu página publicada</h3><p>Con un link que puedes mandar a tus clientes ese mismo día.</p></div>
+<div class="card"><h3>Guía y prompts</h3><p>Paso a paso y los textos exactos que usamos para pedirle cosas a la IA.</p></div>
+<div class="card"><h3>Grupo de WhatsApp</h3><p>Para resolver tus dudas después del taller.</p></div>
+<div class="card"><h3>Trabajo guiado</h3><p>Todo el tiempo practicando, sin teoría de relleno. Coffee break incluido.</p></div>
+</div>
+<div class="guar"><span class="mono" style="display:block;margin-bottom:6px">Después del taller</span>Nivel 2: un asistente de WhatsApp con IA que atienda a tus clientes. Quienes asistan tienen prioridad y precio especial. <a href="https://wa.me/526672110376?text=Hola%2C%20av%C3%ADsame%20del%20Nivel%202%20del%20taller" style="color:var(--accent);font-weight:700">Avísame del Nivel 2</a></div>
+</div>
+</section>
+
+<section id="apartar">
+<div class="wrap rv">
+<div class="n">04 · INVERSIÓN</div>
+<h2 style="margin-top:12px">Aparta tu lugar.</h2>
+<div class="price">
+<div class="p hot">
+<div class="mono p-pre">Preventa · hasta el 2 de diciembre</div>
+<div class="mono p-norm">Precio del taller</div>
+<div class="big p-pre">$600</div>
+<div class="big p-norm">$800</div>
+<div class="cd p-pre" id="cd" aria-label="Tiempo restante de la preventa"><div><b id="cdd">00</b><span>días</span></div><div><b id="cdh">00</b><span>horas</span></div><div><b id="cdm">00</b><span>min</span></div><div><b id="cds">00</b><span>seg</span></div></div>
+<p class="p-pre" style="margin:0 0 20px;color:var(--muted)">Aparta con $200 hoy. El resto lo pagas el día del taller.</p>
+<p class="p-norm" style="margin:0 0 20px;color:var(--muted)">Aparta con $200. El resto lo pagas el día del taller.</p>
+<a class="btn" data-mag href="https://wa.me/526672110376?text=Hola%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20taller%20del%2012%20de%20diciembre">Apartar con $200</a>
+</div>
+<div class="p normal"><div class="mono" style="color:var(--muted)">Precio normal</div><div class="big">$800</div><p style="margin:0;color:var(--muted)">Desde el 3 de diciembre, mientras haya lugares.</p></div>
+</div>
+<div class="guar"><b>Garantía:</b> si al terminar el taller no tienes tu página publicada, te devolvemos todo tu dinero.</div>
+</div>
+</section>
+
+<section>
+<div class="wrap rv">
+<div class="n">05 · QUIÉN LO IMPARTE</div>
+<div class="grid">
+<div class="card"><h3>Misael Ruiz</h3><p>Ingeniero en Sistemas y docente de Ingeniería de Software en la UAdeO. Desarrolla sistemas para negocios en Culiacán y usa la IA todos los días para construir lo que enseña aquí.</p></div>
+<div class="card"><h3>Sábado 12 de diciembre</h3><p>De 9:00 a 13:00, en Culiacán. Te confirmamos el salón y la dirección por WhatsApp al apartar.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap rv">
+<div class="n">06 · PREGUNTAS</div>
+<h2 style="margin:12px 0 20px">Lo que más preguntan.</h2>
+<details><summary>¿Necesito saber programar?</summary><p>No. Escribes lo que quieres en español y la IA genera la página.</p></details>
+<details><summary>¿Tengo que pagar herramientas?</summary><p>No. Usamos versiones gratuitas y la publicación también es gratis. Un dominio propio es opcional y tiene costo aparte.</p></details>
+<details><summary>¿Qué pasa si no se llena el cupo?</summary><p>Si no se confirma el grupo, reprogramamos la fecha o te devolvemos tu apartado completo.</p></details>
+<details><summary>¿Sirve para cualquier negocio?</summary><p>Sí, si ofreces un producto o servicio y quieres que te encuentren y te escriban.</p></details>
+</div>
+</section>
+
+<section class="final">
+<div class="wrap rv" style="position:relative">
+<h2>Quedan 15 lugares.<br><span class="gt">Tu página puede estar en línea el 12 de diciembre.</span></h2>
+<p style="margin:30px 0 0"><a class="btn" data-mag href="https://wa.me/526672110376?text=Hola%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20taller%20del%2012%20de%20diciembre">Apartar por WhatsApp</a></p>
+</div>
+</section>
+
+<footer><div class="wrap">sistematiza.mx · Agencia de IA para negocios · Culiacán, Sinaloa</div></footer>
+
+<div class="sticky" id="sticky"><a class="btn" href="https://wa.me/526672110376?text=Hola%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20taller%20del%2012%20de%20diciembre">Apartar con $200</a></div>
+
+<script>
+(function(){
+var d=document,root=d.documentElement,body=d.body;
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=window.matchMedia('(pointer: fine)').matches;
+function $(s,c){return (c||d).querySelector(s)}
+function $$(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+
+/* Cuenta regresiva de la preventa (hasta 2 dic 2026, 23:59 hora de Culiacán) */
+var end=new Date('2026-12-02T23:59:59-07:00').getTime();
+function pad(n){return n<10?'0'+n:''+n}
+function tick(){
+var left=end-Date.now();
+if(left<=0){body.classList.add('pre-end');return false}
+var s=Math.floor(left/1000);
+$('#cdd').textContent=pad(Math.floor(s/86400));
+$('#cdh').textContent=pad(Math.floor(s%86400/3600));
+$('#cdm').textContent=pad(Math.floor(s%3600/60));
+$('#cds').textContent=pad(s%60);
+return true}
+if(tick()){setInterval(tick,1000)}
+
+/* Barra de progreso, nav y botón fijo en celular */
+var top_=$('#top'),prog=$('#prog'),sticky=$('#sticky'),hero=$('#heroWrap'),tl=$('#tl');
+function onScroll(){
+var h=root.scrollHeight-innerHeight;
+prog.style.transform='scaleX('+(h>0?scrollY/h:0)+')';
+top_.classList.toggle('s',scrollY>30);
+var hb=hero.getBoundingClientRect().bottom;
+sticky.classList.toggle('on',hb<80);
+if(tl&&!reduce){var r=tl.getBoundingClientRect();var p=(innerHeight*.65-r.top)/r.height;tl.style.setProperty('--p',Math.max(0,Math.min(1,p)))}
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+if(reduce&&tl){tl.style.setProperty('--p',1);$$('.row').forEach(function(r){r.classList.add('in')})}
+
+if(reduce)return;
+root.classList.add('js');
+
+/* Aparición al hacer scroll */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+$$('.rv').forEach(function(el){io.observe(el)});
+var rio=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('in',e.isIntersecting||e.boundingClientRect.top<0)})},{threshold:.5});
+$$('.row').forEach(function(el){rio.observe(el)});
+
+/* Contadores */
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,to=+el.dataset.count,t0=performance.now();
+(function step(t){var k=Math.min(1,(t-t0)/1100),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=v;if(k<1)requestAnimationFrame(step)})(t0)})},{threshold:.6});
+$$('[data-count]').forEach(function(el){el.textContent='0';cio.observe(el)});
+
+/* Escritura del prompt en la terminal */
+var typed=$('#typed'),caret=$('#caret'),site=$('#site');
+var txt=typed.textContent;typed.textContent='';caret.style.display='inline-block';
+var i=0;(function type(){if(i<=txt.length){typed.textContent=txt.slice(0,i++);setTimeout(type,i<3?400:26)}else{setTimeout(function(){site.classList.add('show');caret.style.display='none'},350)}})();
+
+/* Luz que sigue al cursor, spotlight en tarjetas, inclinación de la terminal y botones magnéticos */
+if(fine){
+var raf=0,px=0,py=0;
+addEventListener('pointermove',function(e){px=e.clientX;py=e.clientY;if(!raf)raf=requestAnimationFrame(function(){raf=0;body.style.setProperty('--mx',px+'px');body.style.setProperty('--my',py+'px')})},{passive:true});
+$$('.card').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--cx',(e.clientX-r.left)+'px');c.style.setProperty('--cy',(e.clientY-r.top)+'px')})});
+var term=$('#term');
+term.addEventListener('pointermove',function(e){var r=term.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;term.style.setProperty('--ry',(x*8)+'deg');term.style.setProperty('--rx',(-y*8)+'deg')});
+term.addEventListener('pointerleave',function(){term.style.setProperty('--ry','0deg');term.style.setProperty('--rx','0deg')});
+$$('[data-mag]').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})});
+}
+})();
+</script>
+</body>
+</html>
